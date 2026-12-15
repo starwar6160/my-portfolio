@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "Scaling Industrial Telemetry to 10.7 Billion Records"
 date: 2026-04-03
 categories: ["Case Studies"]

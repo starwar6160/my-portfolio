@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "Distributed Real-Time IM Platform"
 date: 2026-06-16
 categories: ["Case Studies"]

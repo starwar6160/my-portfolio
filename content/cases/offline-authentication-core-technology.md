@@ -1,12 +1,18 @@
 ---
-title: "Offline ATM Security Lock with Dynamic Password Authentication"
+technicalDiagnosisCta: true
+title: "Core Technology Development: Offline Banking Authentication"
+aliases: ["/cases/dynamic-password-lock/"]
 date: 2026-06-06
 categories: ["Case Studies"]
 tags: ["Cryptography", "Embedded Systems", "AES", "PSK", "HMAC", "ECDH", "ATM Security", "Offline Authentication", "Hash Chain", "HID", "STM32"]
 description: "Design and implementation of an offline ATM security lock using dynamic passwords, chained state transitions, embedded cryptography, and host-device integration under tight hardware constraints."
 ---
 
-# Offline ATM Security Lock with Dynamic Password Authentication
+## Executive Summary
+
+I independently led the design and implementation of the core security technology for an electronic lock used in ATM maintenance. The lock had to verify time-limited credentials without a continuous network connection, using the memory and processing capacity of an ARM Cortex-M device.
+
+**Focus areas:** offline authentication, embedded cryptography, host-device integration, and commercial product engineering.
 
 ## Project Overview
 
@@ -16,7 +22,7 @@ The system had to work in environments where continuous network access could not
 
 The main constraint was that this was not a server-side security problem. The device ran on resource-limited embedded hardware, and the host side had to integrate with multiple languages and legacy transport layers. The design had to be secure, fast enough for operators, and stable enough to survive real hardware disconnects and message-ordering problems.
 
-My role covered the cryptographic design, the host-device protocol, the embedded implementation, and the troubleshooting of the integration layer.
+I owned the security architecture and dynamic-password algorithm, implemented embedded verification in C, and validated consistent behavior across the lock and host software. I also translated banking customer requirements into tests for authorization timing, clock drift, communication failures, and device recovery.
 
 ## Technical Challenges
 
@@ -60,6 +66,12 @@ Measured improvements from the implementation work included:
 - one request path was reduced from 11 HID packets to 3 packets after serialization and flow tuning
 - elliptic-curve initialization on ARM-class hardware was optimized to about 0.75 seconds with roughly 10 KB of memory use in the embedded path
 
+## Commercial Value
+
+- Enabled time-limited authorization on existing embedded hardware with intermittent connectivity.
+- Made offline access verification practical for maintenance workflows where delays and authentication failures carry operational costs.
+- Exposed reusable interfaces so other engineers could integrate the authentication logic across host applications.
+
 ## Technologies
 
 - C++
@@ -83,3 +95,14 @@ Measured improvements from the implementation work included:
 - SWIG
 - MIRACL
 - Local hash and block-cipher variants used in the deployment (for example, SM3 / SM4)
+
+## What This Means for Your Business
+
+For a difficult core technology assignment, I can assess feasibility, design the architecture, implement critical components, and validate them against the constraints your product has to meet.
+
+## Available Services
+
+- Core technology development and technical feasibility assessment
+- Applied cryptography, offline authentication, and security protocol design
+- Embedded security architecture and resource optimization
+- Standalone technical investigation, B2B consulting, and scoped implementation

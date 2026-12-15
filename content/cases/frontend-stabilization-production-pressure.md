@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "Frontend Stabilization Under Production Pressure"
 date: 2025-12-18
 categories: ["Case Studies"]

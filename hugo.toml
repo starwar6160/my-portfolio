@@ -69,6 +69,10 @@ defaultContentLanguageInSubdir = false
         weight = 50
 
     [[menu.main]]
+        name = "Services"
+        url = "/services/technical-diagnosis/"
+        weight = 10
+    [[menu.main]]
         name = "Legacy Rescue CV"
         url = "/legacy-rescue/"
         weight = 15

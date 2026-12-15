@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "Designing a Carrier-Scale Distributed Control Plane"
 date: 2026-06-06
 categories: ["Case Studies"]

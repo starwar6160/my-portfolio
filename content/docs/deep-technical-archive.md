@@ -47,7 +47,7 @@ This cluster shows how I work across protocol internals, firmware boundaries, ho
 
 ### Cryptographic Control and Offline Authorization
 
-- [Designing a Dynamic Password Lock for Offline ATM Operations](/cases/dynamic-password-lock/)
+- [Designing a Dynamic Password Lock for Offline ATM Operations](/cases/offline-authentication-core-technology/)
 
 This case covers offline unlock design, hash-chained challenge-response, replay resistance, and embedded crypto tradeoffs for secured access hardware.
 

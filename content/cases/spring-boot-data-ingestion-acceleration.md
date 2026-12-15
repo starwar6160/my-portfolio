@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "Merge-Sport: Spring Boot Data Ingestion Acceleration"
 date: 2026-06-06
 categories: ["Case Studies"]

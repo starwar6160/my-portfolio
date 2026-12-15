@@ -41,6 +41,11 @@
     {{- if not (.Param "disableAnchoredHeadings") }}
     {{- partial "anchored_headings.html" .Content -}}
     {{- else }}{{ .Content }}{{ end }}
+    {{- if .Params.technicalDiagnosisCta }}
+    <hr>
+    <p><strong><a href="{{ relref . "/services/technical-diagnosis" }}">Have a similar technical problem?</a></strong><br>
+      Standalone technical investigations and scoped engineering assignments are welcome.</p>
+    {{- end }}
   </div>
   {{- end }}
 

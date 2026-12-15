@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "Legacy Platform Discovery & Modernization"
 date: 2026-06-07
 categories: ["Case Studies"]

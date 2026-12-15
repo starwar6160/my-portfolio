@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "Stabilizing and Modernizing a Legacy Industrial SCADA Platform (Qt 4.7 / VS2003)"
 date: 2026-06-01
 categories: ["Case Studies"]

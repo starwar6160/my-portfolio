@@ -1,0 +1,13 @@
+{{- if and .IsHome (not (.Param "hideFooter")) }}
+  {{- $updated := now.UTC.Add (time.ParseDuration "9h") }}
+  <div class="footer">
+    {{- if eq .Language.Lang "ja" }}最終更新 {{ else if eq .Language.Lang "zh" }}最后更新 {{ else }}Last updated {{ end -}}
+    <time datetime="{{ $updated.Format "2006-01-02T15:04:05+09:00" }}">
+      {{- if eq .Language.Lang "en" -}}
+        {{ $updated.Format "2006-01-02 15:04" }}
+      {{- else -}}
+        {{ $updated.Format "2006年1月2日 15:04" }}
+      {{- end }} JST
+    </time>
+  </div>
+{{- end }}

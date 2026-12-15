@@ -19,7 +19,7 @@ description: "复杂系统性能优化、稳定化与现代化的工程案例。
 - [Web3 招聘骗局中的混淆载荷分析（英文）](/cases/web3-scam-exposure/) · [日文](/ja/cases/web3-scam-exposure/)
 - [3DES / AES 遗留安全加固（英文）](/cases/legacy-3des-hardening/) · [日文](/ja/cases/legacy-3des-hardening/)
 - [C++ × C# / Java 跨语言接口防崩设计（英文）](/cases/cross-language-bridge/) · [日文](/ja/cases/cross-language-bridge/)
-- [离线 ATM 动态密码锁（英文）](/cases/dynamic-password-lock/)
+- [离线 ATM 动态密码锁（英文）](/cases/offline-authentication-core-technology/)
 - [企业预订流程可靠性审计（英文）](/cases/toyoko-inn-audit/) · [日文](/ja/cases/toyoko-inn-audit/)
 - [12KB 内存环境下的系统主权（英文）](/cases/system-sovereignty-12kb/) · [日文](/ja/cases/system-sovereignty-12kb/)
 

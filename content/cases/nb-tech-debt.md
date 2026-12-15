@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "Technical Debt Governance: Dismantling the 'Microservice Tax'"
 date: 2025-12-01
 categories: ["Case Studies"]

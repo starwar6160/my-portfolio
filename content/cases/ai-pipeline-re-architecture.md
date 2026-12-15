@@ -1,4 +1,5 @@
 ---
+technicalDiagnosisCta: true
 title: "AI Pipeline Re-Architecture"
 date: 2026-06-07
 categories: ["Case Studies"]

@@ -19,6 +19,10 @@ I work across AI workflow engineering, backend reliability, and legacy recovery,
 
 Best fit: teams that need AI features to work inside real systems, not isolated demos.
 
+### [Discuss Your Technical Problem](/services/technical-diagnosis/)
+
+Engage me for an independent diagnosis, a scoped fix, or core technology development.
+
 ### Market Fit
 
 I translate complex engineering work into market-recognizable roles: AI Systems Engineer, Backend Reliability Engineer, Platform Engineer, and Technical Lead for production systems.
@@ -105,9 +109,9 @@ I am strongest in environments that need someone who can stabilize operational r
 - Problem: an SD-WAN control plane needed secure edge onboarding, clear interface modeling, and transport choices that could survive weak-network conditions
 - Outcome: selected RabbitMQ, EMQX/MQTT, TLS-PSK, YANG, VPP/DPDK, and QUIC/BBR into a coherent cloud-control and edge-forwarding design
 
-#### Dynamic Password Lock / Offline ATM Authentication
+#### Core Technology Development / Offline Banking Authentication
 
-- [Case study](/cases/dynamic-password-lock/)
+- [Case study](/cases/offline-authentication-core-technology/)
 - Problem: an offline ATM lock needed an 8-digit dynamic password flow that resisted replay, cloning, and forged responses under embedded hardware constraints
 - Outcome: designed a chained unlock protocol around prior close codes, hash-based state transitions, and low-overhead embedded cryptography
 
