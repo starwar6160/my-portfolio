@@ -96,6 +96,15 @@ Measured improvements from the implementation work included:
 - MIRACL
 - Local hash and block-cipher variants used in the deployment (for example, SM3 / SM4)
 
+## Related Patent Records
+
+- CN107633588A
+- CN103530924B
+
+I independently completed all of the technical work described in these two patent records, including the design and implementation, as part of my employment. The company filed the patent applications with its executive named as the inventor. My name does not appear as an inventor in the published records.
+
+I cite these records to document the technology I developed. I make no claim of patent ownership.
+
 ## What This Means for Your Business
 
 For a difficult core technology assignment, I can assess feasibility, design the architecture, implement critical components, and validate them against the constraints your product has to meet.
