@@ -21,7 +21,7 @@ Best fit: teams that need AI features to work inside real systems, not isolated 
 
 ### [Discuss Your Technical Problem](/services/technical-diagnosis/)
 
-Engage me for an independent diagnosis, a scoped fix, or core technology development.
+I trace complex failures across technology boundaries and turn the findings into practical fixes. Engage me for an independent diagnosis, a scoped fix, or core technology development.
 
 ### Market Fit
 

@@ -1,10 +1,14 @@
 ---
 title: "Independent Technical Diagnosis & Problem Resolution"
-description: "Engage an independent engineer for a scoped technical investigation, performance optimization, legacy recovery, or core technology development."
+description: "Cross-domain engineering and root cause analysis for complex failures in unfamiliar, undocumented, and legacy systems."
 hideMeta: true
 ---
 
-Bring a specific technical problem. I provide independent investigations, targeted engineering solutions, and core technology development, backed by more than 20 years of hands-on engineering experience. You can engage me for one investigation, a scoped implementation, or ongoing engineering work.
+## Cross-Domain Engineering & Root Cause Analysis
+
+With over 20 years of cross-domain engineering experience, I identify where complex problems actually originate, choose the investigative methods that fit the evidence, and quickly acquire the specific knowledge needed to resolve them.
+
+I combine systems-level judgment with AI-assisted investigation to reduce unnecessary trial and error in unfamiliar, undocumented, and legacy environments. You can engage me for a single investigation, a scoped implementation, or ongoing engineering work.
 
 [Discuss your technical problem](/contact/)
 
@@ -22,7 +26,9 @@ Bring a specific technical problem. I provide independent investigations, target
 
 ### Technical Diagnosis and Root Cause Analysis
 
-Investigate complex problems across software, infrastructure, protocols, and runtime behavior.
+Complex engineering failures often cross technology boundaries. I investigate across application code, compilers, binary interfaces, operating systems, communication protocols, databases, and hardware as the evidence warrants.
+
+I combine investigative techniques from different engineering disciplines to solve problems that span multiple layers. AI accelerates the investigation. Engineering experience determines where to look, what to test, and which conclusions the evidence supports.
 
 ### Performance and Cost Optimization
 
